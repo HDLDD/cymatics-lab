@@ -2,7 +2,9 @@
 
 用真实音频频谱与圆膜驻波模态驱动三维金属细沙、共振液面和磁流体，探索声音的几何。音频只在浏览器本地处理，不上传。
 
-**在线访问：** https://hdldd.github.io/cymatics-lab/
+**在线访问：**
+- GitHub Pages：https://hdldd.github.io/cymatics-lab/
+- 国内直连镜像：http://114.132.102.121:8000/cymatics-lab/
 
 ## 功能
 
