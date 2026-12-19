@@ -1,0 +1,39 @@
+声形实验室 · 古典测试音频
+
+1) 肖邦-夜曲Op9No2.ogg
+   作曲：Frédéric Chopin（作品已无版权）
+   演奏：Peter Johnston（Musopen）
+   时长：4:19 ｜ 格式：OGG Vorbis 单声道
+   来源：Wikimedia Commons / Musopen
+   https://commons.wikimedia.org/wiki/File:Chopin_Nocturne_No._2_in_E_Flat_Major,_Op._9.ogg
+   授权：CC0（公有领域贡献，无使用限制）
+
+2) 莫扎特-弦乐小夜曲K525-第一乐章.ogg
+   作曲：W. A. Mozart（作品已无版权）
+   演奏：Musopen（European Archive 来源）
+   时长：4:13 ｜ 格式：OGG Vorbis 单声道
+   来源：Wikimedia Commons / Musopen
+   https://commons.wikimedia.org/wiki/File:Mozart_K525_Serenade_in_G_Major_1_-_Allegro.ogg
+   授权：公有领域（Public Domain）
+
+3) 维瓦尔第-四季-春-第一乐章.mp3
+   作曲：Antonio Vivaldi（作品已无版权）
+   演奏：John Harrison（小提琴）与 Wichita State University Chamber Players
+   时长：3:35 ｜ 格式：MP3
+   来源：Free Music Archive
+   https://freemusicarchive.org/music/John_Harrison_with_the_Wichita_State_University_Chamber_Players/The_Four_Seasons_Vivaldi/
+   授权：CC BY-SA 3.0（署名 + 相同方式共享）
+   署名要求：John Harrison with the Wichita State University Chamber Players，
+   来源 Free Music Archive，许可 CC BY-SA 3.0。
+
+4) 巴赫-托卡塔与赋格BWV565-管风琴.mp3
+   作曲：J. S. Bach（作品已无版权）
+   演奏：James Kibbie（管风琴）
+   时长：9:16 ｜ 格式：MP3 立体声
+   来源：Free Music Archive（James Kibbie 巴赫管风琴全集）
+   https://freemusicarchive.org/music/James_Kibbie/Bach_Organ_Works_Fantasias_and_Fugues_Toccatas_and_Fugues/BWV0565/
+   授权：CC BY-NC-ND 3.0（署名 + 非商业 + 不得演绎）
+   署名要求：James Kibbie，来源 Free Music Archive，许可 CC BY-NC-ND 3.0。
+   个人学习与非商业实验可直接使用，请勿用于商业用途。
+
+说明：这些文件仅用于本机实验，未随站点发布；在“文件”标签把音频拖进页面或点“选择文件”即可载入。
